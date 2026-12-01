@@ -1,5 +1,6 @@
 import { api } from "../../services/api";
 import "../../styles/auth.css";
+import SelecteurPhoto from "./SelecteurPhoto";
 
 export const CHAMPS = ["nom", "prenom", "email", "mot_de_passe", "role", "statut", "telephone", "adresse",
   "date_naissance", "formation", "niveau", "specialite", "type_contrat"];
@@ -104,7 +105,7 @@ export default function FormulaireUtilisateur({ valeurs, setValeurs, formations 
           {valeurs.id && (
             <div className="col-12 mb-3">
               <label htmlFor="u-photo">Photo</label>
-              <input id="u-photo" type="file" accept="image/*" className="form-control" onChange={(e) => setPhoto(e.target.files[0])} />
+              <SelecteurPhoto id="u-photo" onChange={setPhoto} />
             </div>
           )}
         </div>

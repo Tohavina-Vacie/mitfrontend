@@ -2,6 +2,7 @@ import { useState } from "react";
 import { api } from "../../services/api";
 import { useAuth } from "../../Context/AuthContext";
 import ChampMotDePasse from "../../assets/Components/ChampMotDePasse";
+import SelecteurPhoto from "../../assets/Components/SelecteurPhoto";
 
 export default function Parametres() {
   const { user, majUser } = useAuth();
@@ -129,13 +130,7 @@ export default function Parametres() {
           </div>
           <div className="col-sm-6 mb-3">
             <label htmlFor="photo">Photo de profil</label>
-            <input
-              id="photo"
-              type="file"
-              accept="image/*"
-              className="form-control"
-              onChange={(e) => setPhoto(e.target.files[0])}
-            />
+            <SelecteurPhoto id="photo" valeur={photo} onChange={setPhoto} />
           </div>
         </div>
         <button className="btn btn-orange">
