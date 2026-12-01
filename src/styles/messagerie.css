@@ -1,0 +1,94 @@
+/* Messagerie : mode groupe et pièces jointes */
+.dash-mode {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.dash-mode button {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--bord);
+  background: transparent;
+  color: inherit;
+  font-weight: 600;
+}
+.dash-mode button.actif {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: #fff;
+}
+.dash-msg-tete small.membres {
+  display: block;
+  max-width: 420px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dash-pieces {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+  white-space: normal;
+}
+.dash-piece {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.22);
+  border: 0;
+  border-radius: 10px;
+  padding: 6px 10px;
+  color: inherit;
+  text-align: left;
+  font-size: 0.8rem;
+  width: 100%;
+}
+.dash-piece small {
+  display: block;
+  opacity: 0.7;
+  margin: 0;
+}
+.dash-piece-img {
+  display: block;
+  max-width: 220px;
+  max-height: 180px;
+  border-radius: 10px;
+  cursor: pointer;
+  object-fit: cover;
+}
+.dash-pieces-choisies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 18px 0;
+}
+.dash-pieces-choisies span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #1a2340;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  max-width: 240px;
+}
+.dash-pieces-choisies span em {
+  font-style: normal;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dash-pieces-choisies button {
+  background: none;
+  border: 0;
+  color: inherit;
+  padding: 0;
+  line-height: 1;
+}
+.dash-msg-saisie .dash-joindre {
+  align-self: center;
+  cursor: pointer;
+  margin: 0;
+}

@@ -3,6 +3,7 @@ import { api, urlFichier } from "../services/api";
 import { useAuth } from "../Context/AuthContext";
 import "../styles/auth.css";
 import "../styles/formations.css"; // pour le style des pastilles
+import SelecteurPhoto from "../assets/Components/SelecteurPhoto";
 
 const CHAMPS = ["nom", "prenom", "telephone", "adresse", "date_naissance"];
 
@@ -138,15 +139,9 @@ export default function Profil() {
           </div>
           <div className="col-sm-6 mb-3">
             <label htmlFor="photo">Photo de profil</label>
-            <input
-              id="photo"
-              type="file"
-              accept="image/*"
-              className="form-control"
-              onChange={(e) => setPhoto(e.target.files[0])}
-            />
+            <SelecteurPhoto id="photo" onChange={setPhoto} />
           </div>
-          <div className="mb-4">
+          <div className="col-12 mb-4">
             <label htmlFor="ancien_mdp">Ancien mot de passe</label>
             <input
               id="ancien_mdp"
@@ -158,7 +153,7 @@ export default function Profil() {
               onChange={change}
             />
           </div>
-          <div className="col-12 mb-5">
+          <div className="col-12 mb-4">
             <label htmlFor="mdp">
               Nouveau mot de passe (laisser vide pour ne pas changer)
             </label>
